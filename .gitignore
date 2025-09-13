@@ -1,0 +1,13 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Arquivos de ambiente com segredos
+.env
+
+# Pastas de cache do Python
+__pycache__/
+*.pyc
+
+# Banco de dados vetorial gerado
+vectorstore/
